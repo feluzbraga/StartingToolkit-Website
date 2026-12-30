@@ -30,3 +30,11 @@ The page currently uses a CSS-built product preview, not a screenshot of the liv
 - SEO: `sitemap.xml`, `robots.txt`, canonical URLs, hreflang, Open Graph, and BlogPosting structured data are included.
 
 The three initial articles are published as nine localized pages. Review the copy and replace the publication date if you schedule them for a later date. The calls to action link to the corresponding language landing page.
+
+## Umbrella preview (2026-12-30)
+
+- `/` is the new English umbrella home: Plan and Clinics lines live, Shops/Services marked coming soon.
+- New product pages: `/workbook/` (EN, US$ 14.99), `/es/plan-de-negocio/` (ES, US$ 14.99), `/clinicas/` (PT, R$ 27), CTAs to Hotmart.
+- Existing `/pt/ /en/ /es/` platform pages, blog articles, privacy/terms, robots and checkout config preserved; sitemap updated.
+- Root `en.html`/`pt.html`/`es.html` now redirect to the matching blog language page.
+- Preview only: not deployed. Privacy/terms are still internal drafts and need operator details before launch.
